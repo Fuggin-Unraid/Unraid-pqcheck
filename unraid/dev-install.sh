@@ -15,7 +15,7 @@ VER=dev-${SHA:0:7}
 if pgrep -x pqcheck-unraid >/dev/null 2>&1; then echo "NOT IDLE - nothing installed"; exit 1; fi
 T=$(mktemp -d /tmp/pqcheck-dev.XXXXXX)
 trap 'rm -rf "$T"' EXIT
-curl -fsSL "https://codeload.github.com/FugginOld/Unraid-pqcheck/tar.gz/$SHA" | tar -xz -C "$T" --strip-components=1
+curl -fsSL "https://codeload.github.com/Fuggin-Unraid/Unraid-pqcheck/tar.gz/$SHA" | tar -xz -C "$T" --strip-components=1
 (cd "$T" && sha256sum -c --quiet "$SUMS") || { echo "HASH MISMATCH - nothing installed"; exit 1; }
 
 echo "building (the first run downloads $IMAGE)"

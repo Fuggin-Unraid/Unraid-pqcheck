@@ -4,7 +4,7 @@
 
 Please **don't open a public issue** for a security problem.
 
-Report it privately through GitHub: on this repository, go to **Security → Report a vulnerability** ([direct link](https://github.com/FugginOld/Unraid-pqcheck/security/advisories/new)). Include the plugin version (shown at the top of the scanner page), your Unraid version and the steps to reproduce.
+Report it privately through GitHub: on this repository, go to **Security → Report a vulnerability** ([direct link](https://github.com/Fuggin-Unraid/Unraid-pqcheck/security/advisories/new)). Include the plugin version (shown at the top of the scanner page), your Unraid version and the steps to reproduce.
 
 Only the latest release is supported.
 
@@ -15,7 +15,7 @@ Only the latest release is supported.
 - making the plugin connect somewhere a user didn't ask it to, including sweeping public address ranges;
 - anything in the release package that isn't built from this repository.
 
-A server being classified wrongly is a bug, not a vulnerability: please [open an issue](https://github.com/FugginOld/Unraid-pqcheck/issues/new/choose).
+A server being classified wrongly is a bug, not a vulnerability: please [open an issue](https://github.com/Fuggin-Unraid/Unraid-pqcheck/issues/new/choose).
 
 ## What the plugin sends over the network
 
