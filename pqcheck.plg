@@ -4,11 +4,11 @@
 <!ENTITY author    "FugginOld">
 <!ENTITY version   "2026.12.09.3">
 <!ENTITY launch    "Tools/PostQuantumCheck">
-<!ENTITY pluginURL "https://raw.githubusercontent.com/FugginOld/Unraid-pqcheck/main/pqcheck.plg">
+<!ENTITY pluginURL "https://raw.githubusercontent.com/Fuggin-Unraid/Unraid-pqcheck/main/pqcheck.plg">
 <!ENTITY sha256    "713a435e5b9e5db13b1aa221d615370bea9c2d0ed23fb9c3f97681d63a7262a4">
 ]>
 
-<PLUGIN name="&name;" author="&author;" version="&version;" launch="&launch;" pluginURL="&pluginURL;" icon="Unraid-pqcheck.png" min="7.0.0" support="https://github.com/FugginOld/Unraid-pqcheck/issues">
+<PLUGIN name="&name;" author="&author;" version="&version;" launch="&launch;" pluginURL="&pluginURL;" icon="Unraid-pqcheck.png" min="7.0.0" support="https://github.com/Fuggin-Unraid/Unraid-pqcheck/issues">
 
 <CHANGES>
 ###2026.12.09.3###
@@ -38,7 +38,7 @@
 
 <!-- version and sha256 above are written by .github/workflows/plugin.yml at release. -->
 <FILE Name="/boot/config/plugins/pqcheck/pqcheck-&version;-x86_64-1.txz" Run="upgradepkg --install-new">
-<URL>https://github.com/FugginOld/Unraid-pqcheck/releases/download/&version;/pqcheck-&version;-x86_64-1.txz</URL>
+<URL>https://github.com/Fuggin-Unraid/Unraid-pqcheck/releases/download/&version;/pqcheck-&version;-x86_64-1.txz</URL>
 <SHA256>&sha256;</SHA256>
 </FILE>
 
