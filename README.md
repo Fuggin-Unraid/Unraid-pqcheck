@@ -5,9 +5,9 @@
 
 # Unraid-pqcheck
 
-[![Plugin](https://github.com/Fuggin-Unraid/Unraid-pqcheck/actions/workflows/plugin.yml/badge.svg)](https://github.com/Fuggin-Unraid/Unraid-pqcheck/actions/workflows/plugin.yml)
-[![Release](https://img.shields.io/github/v/release/Fuggin-Unraid/Unraid-pqcheck)](https://github.com/Fuggin-Unraid/Unraid-pqcheck/releases/latest)
-[![License: MIT](https://img.shields.io/github/license/Fuggin-Unraid/Unraid-pqcheck)](LICENSE)
+[![Plugin](https://github.com/FugginOld-Unraid/Unraid-pqcheck/actions/workflows/plugin.yml/badge.svg)](https://github.com/FugginOld-Unraid/Unraid-pqcheck/actions/workflows/plugin.yml)
+[![Release](https://img.shields.io/github/v/release/FugginOld-Unraid/Unraid-pqcheck)](https://github.com/FugginOld-Unraid/Unraid-pqcheck/releases/latest)
+[![License: MIT](https://img.shields.io/github/license/FugginOld-Unraid/Unraid-pqcheck)](LICENSE)
 
 **Is your homelab post-quantum yet?** This Unraid plugin checks the SSH servers and TLS services on your network (web UIs, reverse proxies, self-hosted apps, devices on your Tailscale or NetBird mesh) and tells you whether they use post-quantum key exchange.
 
@@ -26,7 +26,7 @@ Needs Unraid 7.0 or later on x86_64. The Dashboard tile needs 7.2 or later.
 In the webGui, go to **Plugins → Install Plugin**, paste this and press **Install**:
 
 ```
-https://raw.githubusercontent.com/Fuggin-Unraid/Unraid-pqcheck/main/pqcheck.plg
+https://raw.githubusercontent.com/FugginOld-Unraid/Unraid-pqcheck/main/pqcheck.plg
 ```
 
 Removing it from the Plugins page takes away the program, the command and the schedule. Your settings stay in `/boot/config/plugins/pqcheck`, and your history stays in its folder.
@@ -112,7 +112,7 @@ Which algorithm counts as what is in [`internal/rules/rules.json`](internal/rule
 
 ## Problems and security
 
-- A result looks wrong, or something misbehaves: [open an issue](https://github.com/Fuggin-Unraid/Unraid-pqcheck/issues/new/choose).
+- A result looks wrong, or something misbehaves: [open an issue](https://github.com/FugginOld-Unraid/Unraid-pqcheck/issues/new/choose).
 - A security problem: report it privately. See [SECURITY.md](SECURITY.md).
 
 ## Development
