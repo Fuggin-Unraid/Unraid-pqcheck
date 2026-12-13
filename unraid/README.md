@@ -42,4 +42,4 @@ If the job publishes the release but cannot push `pqcheck.plg` (for example
 `main` moved meanwhile), delete that release and re-run the job.
 
 For Community Apps, the template lives in
-[unraid-templates](https://github.com/Fuggin-Unraid/unraid-templates).
+[unraid-templates](https://github.com/FugginOld-Unraid/unraid-templates).
